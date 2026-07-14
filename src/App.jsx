@@ -6,6 +6,8 @@ import './App.css'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import AddVolunteer from './components/AddVolunteer'
 import HomePage from './components/HomePage'
+import ViewVolunteer from './components/ViewVolunteer'
+import NavBar from './components/-NavBar'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -13,10 +15,12 @@ function App() {
   return (
     <>
       <BrowserRouter>
+      <NavBar/>
       <Routes>
 
         <Route path='/' element={<HomePage/>}/>
         <Route path='/add' element={<AddVolunteer/>}/>
+        <Route path='/view' element={<ViewVolunteer/>}/>
       </Routes>
       </BrowserRouter>
     </>
